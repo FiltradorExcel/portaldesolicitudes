@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173f35">
+  <meta name="description" content="Portal de registro y seguimiento de solicitudes de apoyo comunitario.">
+  <title>Solicitar apoyo | Ruta Solidaria</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="index.html" aria-label="Ruta Solidaria, inicio">
+    <span class="brand-symbol"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 32S7 24.2 7 14.8C7 8.5 15.1 5.7 20 12c4.9-6.3 13-3.5 13 2.8C33 24.2 20 32 20 32Z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 20h5l2-4 3.2 8 2-4H29" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+    <span class="brand-name">ruta <b>solidaria</b><small>RED DE APOYO COMUNITARIO</small></span>
+  </a>
+  <nav class="top-nav"><a class="nav-current" href="#solicitud">Solicitar apoyo</a><a href="#consultar">Consultar solicitud</a></nav>
+  <a class="nav-help" href="#ayuda"><span>¿Necesitas ayuda?</span><b>Conoce cómo funciona</b></a>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-copy">
+      <div class="eyebrow"><span class="eyebrow-dot"></span> UNIDOS LLEGAMOS MÁS LEJOS</div>
+      <h1>Tu bienestar<br>también es <em>nuestra ruta.</em></h1>
+      <p>Cuéntanos qué está pasando en tu hogar. Queremos conocer tus necesidades para organizar una respuesta solidaria, responsable y oportuna.</p>
+      <div class="hero-trust">
+        <span><i>✓</i> Registro gratuito</span><span><i>✓</i> Seguimiento de tu caso</span><span><i>✓</i> Datos protegidos</span>
+      </div>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <div class="visual-orbit orbit-a"></div><div class="visual-orbit orbit-b"></div>
+      <div class="visual-main"><div class="visual-heart">♡</div><strong>La ayuda empieza<br>escuchándote.</strong><span>Tu solicitud importa.</span><div class="visual-people"><i>●</i><i>●</i><i>●</i><i>●</i><b>+ comunidad</b></div></div>
+      <span class="visual-spark spark-a">✳</span><span class="visual-spark spark-b">✦</span>
+    </div>
+  </section>
+
+  <section class="workspace" id="solicitud">
+    <div class="main-column">
+      <div class="form-intro">
+        <div><span class="eyebrow">REGISTRO DE SOLICITUD</span><h2>Empecemos por conocerte</h2><p>Completa estos pasos. Te tomará aproximadamente 4 minutos.</p></div>
+        <div class="time-chip"><span>◷</span> 4 min aprox.</div>
+      </div>
+      <div class="wizard-card">
+        <div class="progress-area">
+          <div class="progress-top"><span id="stepLabel">PASO 1 DE 4</span><b id="progressPercent">25%</b></div>
+          <div class="progress-track"><span id="progressBar" style="width:25%"></span></div>
+          <div class="step-labels"><span class="step-label active" data-label="0">Contacto</span><span class="step-label" data-label="1">Tu hogar</span><span class="step-label" data-label="2">Necesidades</span><span class="step-label" data-label="3">Confirmación</span></div>
+        </div>
+
+        <form id="requestForm" novalidate>
+          <section class="wizard-step active" data-step="0">
+            <div class="step-heading"><div class="step-icon">01</div><div><h3>¿Con quién podemos comunicarnos?</h3><p>Registra los datos de la persona responsable de la solicitud.</p></div></div>
+            <div class="fields two-cols">
+              <label class="field full"><span>Nombre y apellidos <b>*</b></span><input name="nombre" required maxlength="120" autocomplete="name" placeholder="Escribe tu nombre completo"><small class="field-error"></small></label>
+              <label class="field"><span>Documento de identidad <b>*</b></span><input name="documento" required inputmode="numeric" maxlength="12" minlength="8" placeholder="Número de DNI"><small class="field-hint">Ingresa entre 8 y 12 caracteres.</small><small class="field-error"></small></label>
+              <label class="field"><span>Teléfono / celular <b>*</b></span><input name="telefono" required inputmode="tel" maxlength="20" autocomplete="tel" placeholder="Ej. 987 654 321"><small class="field-error"></small></label>
+              <label class="field"><span>Correo electrónico <small>(opcional)</small></span><input name="correo" type="email" maxlength="150" autocomplete="email" placeholder="tunombre@correo.com"><small class="field-error"></small></label>
+              <label class="field"><span>Medio de contacto preferido</span><select name="medio_contacto"><option value="WhatsApp">WhatsApp</option><option value="Llamada telefónica">Llamada telefónica</option><option value="Correo electrónico">Correo electrónico</option></select></label>
+            </div>
+            <div class="step-tip"><span>ⓘ</span><p>Usaremos estos datos únicamente para comunicarnos contigo sobre esta solicitud. Verifica que el teléfono esté activo.</p></div>
+          </section>
+
+          <section class="wizard-step" data-step="1">
+            <div class="step-heading"><div class="step-icon">02</div><div><h3>Conozcamos a tu hogar</h3><p>Esta información ayuda a comprender cuántas personas necesitan apoyo.</p></div></div>
+            <div class="household-total"><div><span>Personas que viven en el hogar</span><small>Inclúyete en el conteo.</small></div><div class="counter"><button type="button" data-counter="menos" aria-label="Disminuir integrantes">−</button><output id="membersOutput">1</output><button type="button" data-counter="mas" aria-label="Aumentar integrantes">+</button></div><input type="hidden" name="integrantes" value="1"></div>
+            <div class="group-title">¿Quiénes conforman tu hogar?</div>
+            <div class="people-grid">
+              <div class="people-card"><span class="people-emoji">🧒</span><div><b>Niñas, niños y adolescentes</b><small>Menores de 18 años</small></div><div class="mini-counter"><button type="button" data-count="menores" data-delta="-1">−</button><output id="menoresOutput">0</output><button type="button" data-count="menores" data-delta="1">+</button></div><input type="hidden" name="menores" value="0"></div>
+              <div class="people-card"><span class="people-emoji">👵</span><div><b>Personas adultas mayores</b><small>60 años o más</small></div><div class="mini-counter"><button type="button" data-count="mayores" data-delta="-1">−</button><output id="mayoresOutput">0</output><button type="button" data-count="mayores" data-delta="1">+</button></div><input type="hidden" name="mayores" value="0"></div>
+              <div class="people-card"><span class="people-emoji">♿</span><div><b>Movilidad reducida</b><small>Personas que requieren apoyo de movilidad</small></div><div class="mini-counter"><button type="button" data-count="movilidad" data-delta="-1">−</button><output id="movilidadOutput">0</output><button type="button" data-count="movilidad" data-delta="1">+</button></div><input type="hidden" name="movilidad" value="0"></div>
+            </div>
+            <div class="inline-alert" id="householdAlert">Cada cantidad debe ser igual o menor al total de integrantes. Una persona puede pertenecer a más de un grupo.</div>
+            <div class="fields two-cols location-fields">
+              <label class="field"><span>Distrito / localidad <b>*</b></span><input name="distrito" required maxlength="100" placeholder="Ej. Chilca"><small class="field-error"></small></label>
+              <label class="field"><span>Provincia <b>*</b></span><input name="provincia" required maxlength="100" placeholder="Ej. Cañete"><small class="field-error"></small></label>
+              <label class="field full"><span>Dirección y referencia <b>*</b></span><input name="direccion" required maxlength="220" placeholder="Calle, avenida, sector, número o referencia"><small class="field-error"></small></label>
+            </div>
+          </section>
+
+          <section class="wizard-step" data-step="2">
+            <div class="step-heading"><div class="step-icon">03</div><div><h3>¿Qué tipo de apoyo necesitas?</h3><p>Puedes seleccionar más de una opción. Marca las que correspondan a tu situación actual.</p></div></div>
+            <div class="need-grid">
+              <label class="need-option"><input type="checkbox" name="necesidades" value="Alimentos"><span class="need-emoji">🥫</span><span><b>Alimentos</b><small>Canasta básica y víveres</small></span><i>✓</i></label>
+              <label class="need-option"><input type="checkbox" name="necesidades" value="Higiene"><span class="need-emoji">🧼</span><span><b>Higiene</b><small>Aseo y cuidado personal</small></span><i>✓</i></label>
+              <label class="need-option"><input type="checkbox" name="necesidades" value="Abrigo"><span class="need-emoji">🧥</span><span><b>Abrigo</b><small>Ropa, frazadas y mantas</small></span><i>✓</i></label>
+              <label class="need-option"><input type="checkbox" name="necesidades" value="Salud"><span class="need-emoji">🩹</span><span><b>Apoyo de salud</b><small>Orientación o insumos básicos</small></span><i>✓</i></label>
+              <label class="need-option"><input type="checkbox" name="necesidades" value="Educación"><span class="need-emoji">📚</span><span><b>Educación</b><small>Útiles y materiales escolares</small></span><i>✓</i></label>
+              <label class="need-option"><input type="checkbox" name="necesidades" value="Otro"><span class="need-emoji">＋</span><span><b>Otro tipo de apoyo</b><small>Una necesidad diferente</small></span><i>✓</i></label>
+            </div>
+            <div class="fields">
+              <label class="field"><span>Cuéntanos un poco más sobre tu situación <small>(opcional)</small></span><textarea name="descripcion" rows="4" maxlength="800" placeholder="¿Hay alguna circunstancia que consideres importante que el equipo conozca?"></textarea><small class="char-count"><span id="charCount">0</span>/800 caracteres</small></label>
+            </div>
+            <div class="step-tip"><span>♡</span><p>No necesitas compartir detalles íntimos ni diagnósticos médicos. Describe solamente lo necesario para entender el apoyo que solicitas.</p></div>
+          </section>
+
+          <section class="wizard-step" data-step="3">
+            <div class="step-heading"><div class="step-icon">04</div><div><h3>Revisa antes de enviar</h3><p>Comprueba que la información sea correcta. Podrás volver a editar cualquier sección.</p></div></div>
+            <div id="reviewSummary" class="review-summary"></div>
+            <label class="consent-box"><input type="checkbox" name="consentimiento" required><span><b>Confirmo que la información es correcta.</b><small>Autorizo el uso de estos datos para gestionar y dar seguimiento a mi solicitud de apoyo, conforme a la finalidad informada.</small></span></label>
+            <div class="privacy-box"><span>🔒</span><p><b>Tu información merece cuidado.</b><br>Los datos personales de esta solicitud no se mostrarán públicamente. El equipo autorizado los utilizará para evaluar y gestionar el caso.</p></div>
+          </section>
+
+          <div class="form-error-global" id="formError" role="alert"></div>
+          <div class="wizard-actions"><button type="button" class="btn-back" id="backBtn" disabled>← Anterior</button><span class="required-note"><b>*</b> Campos obligatorios</span><button type="button" class="btn-next" id="nextBtn">Continuar <span>→</span></button><button type="submit" class="btn-next hidden" id="submitBtn">Enviar solicitud <span>✓</span></button></div>
+        </form>
+        <section id="successPanel" class="success-state hidden" aria-live="polite"></section>
+      </div>
+    </div>
+
+    <aside class="side-column">
+      <section class="side-card process-card" id="ayuda"><div class="side-card-kicker">ASÍ TE ACOMPAÑAMOS</div><h3>Un proceso claro,<br>paso a paso.</h3>
+        <div class="process-list"><div><i>1</i><span><b>Nos cuentas tu situación</b><small>Registras los datos de tu hogar.</small></span></div><div><i>2</i><span><b>Revisamos tu solicitud</b><small>El equipo verifica la información y necesidad.</small></span></div><div><i>3</i><span><b>Evaluamos alternativas</b><small>Consideramos la prioridad y los recursos disponibles.</small></span></div><div><i>4</i><span><b>Te mantenemos informado</b><small>Consulta los cambios con tu código.</small></span></div></div>
+      </section>
+      <section class="side-card tracking-card" id="consultar"><div class="side-card-kicker">SEGUIMIENTO DE SOLICITUD</div><div class="track-icon">⌕</div><h3>¿Ya tienes tu código?</h3><p>Consulta el estado de tu solicitud y las últimas novedades.</p>
+        <form id="trackForm"><label for="trackingCode">Código de seguimiento</label><input id="trackingCode" name="code" required maxlength="20" placeholder="Ej. RS-A1B2C3D4"><button class="track-button" type="submit">Consultar solicitud <span>→</span></button></form>
+        <div id="trackingResult" class="tracking-result hidden" aria-live="polite"></div>
+      </section>
+      <section class="support-card"><div class="support-icon">♡</div><div><b>¿Necesitas ayuda para completar el registro?</b><p>Un voluntario puede orientarte o registrar la solicitud en tu representación.</p></div></section>
+      <div class="side-footnote"><span>✓</span> La solicitud es gratuita. Registrar un caso no garantiza la entrega inmediata de ayuda; cada situación será revisada por el equipo.</div>
+    </aside>
+  </section>
+</main>
+<footer class="footer"><a class="brand footer-brand" href="#"><span class="brand-symbol small-symbol">RS</span><span class="brand-name">ruta <b>solidaria</b></span></a><span>Una comunidad que se organiza para ayudar.</span><span>© 2026 Ruta Solidaria</span></footer>
+<div class="toast" id="toast" role="status"></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
